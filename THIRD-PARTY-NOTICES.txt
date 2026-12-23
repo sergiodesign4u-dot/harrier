@@ -1,0 +1,20 @@
+What in this repository belongs to other people. The LICENSE file does not
+cover it.
+
+1. TYPEFACES. Pages load their typefaces from Google Fonts. No font file
+   stands in this repository. Each family has its own licence, shown on its page
+   at https://fonts.google.com.
+
+2. MERMAID. Some documentation pages load it from cdn.jsdelivr.net. No copy
+   stands in this repository. MIT License, https://github.com/mermaid-js/mermaid
+
+3. REFERENCE PICTURES, design/concept/assets/refs/
+   Works of other people, kept as references for the visual direction. The
+   rights stay with their owners.
+
+4. SCREENSHOTS AND QUOTES IN THE RESEARCH, research/
+   Pages of other products, reviews and forum posts are shown as sources, for
+   study and comment. The rights stay with their owners.
+
+5. NAMES AND LOGOS of other companies and products belong to their owners. Harrier has
+   no link with them.
